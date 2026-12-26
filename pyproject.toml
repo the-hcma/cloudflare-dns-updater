@@ -37,7 +37,7 @@ dependencies = [
     "cloudflare>=5.11.0",
     "idna>=3.22",
     "librt>=0.17.0",
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
     "netifaces>=0.11.0",
     "requests>=2.34.2",
     "ruff>=0.17.7",
@@ -67,7 +67,7 @@ packages = ["src/dns_updater"]
 
 [dependency-groups]
 dev = [
-    "mypy>=2.4.1",
+    "mypy>=2.5.0",
     "pytest>=9.2.0",
     "ruff>=0.17.7",
     "types-requests>=2.33.0.20261030",
